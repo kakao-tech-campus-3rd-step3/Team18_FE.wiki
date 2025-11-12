@@ -1,6 +1,6 @@
 # 전남대 동아리 통합 플랫폼
 
-- [🏠 Home](Home)
+- [Home](Home)
 - [프로젝트 소개](Project-Overview)
 - [기술 스택](Tech-Stack)
 - [기능 소개 (Feature List)](Feature-List)
